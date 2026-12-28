@@ -3,11 +3,11 @@ name: GitHub CI
 on:
   push:
     # test this branch and staged PRs based on this branch code
-    branches: [ "main", "auto" ]
+    branches: [ "master", "auto" ]
 
   pull_request:
     # test PRs targeting this branch code
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
 
@@ -22,8 +22,8 @@ jobs:
           sudo apt-get --quiet=2 install build-essential bmake
 
       - name: Checkout gophernicus sources
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - run: ./configure
       - run: bmake
-      - run: .travis/test.sh
+      - run: .ci/test.sh

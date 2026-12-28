@@ -70,7 +70,7 @@ src/files.h: src/bin2c
 # Check cases
 
 check:
-	@sh .travis/test.sh
+	@sh .ci/test.sh
 
 # Clean cases
 

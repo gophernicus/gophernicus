@@ -1,16 +1,22 @@
+name: Shellcheck
+permissions: {}
+
+
 on:
   push:
-    branch:
-      - main
+    # test this branch and staged PRs based on this branch code
+    branches: [ "main", "auto" ]
 
-name: 'Trigger: Push action'
+  pull_request:
+    # test PRs targeting this branch code
+    branches: [ "main" ]
 
 jobs:
   shellcheck:
     name: Shellcheck
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
     - name: Run ShellCheck
       uses: ludeeus/action-shellcheck@master
       with:
