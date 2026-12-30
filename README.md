@@ -108,7 +108,7 @@ simply hidden from all listings and denied if a client asks for them.
 
 The `-nx` option prevents execution of any script or external file,
 and the `-nu` option suppresses scanning for and serving of `~user`
-directories (which are normally at `~/public_html/` for each user).
+directories (which are normally at `~/public_gopher/` for each user).
 
 ### OpenBSD-specific Security
 
