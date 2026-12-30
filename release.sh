@@ -8,7 +8,7 @@ git branch "v${RELEASE}"
 
 # Create tmpdir
 TMPDIR=$(mktemp -d)
-cp -r . "${TMPDIR}/gophernicus-${RELEASE}"
+cp -R . "${TMPDIR}/gophernicus-${RELEASE}"
 cd "${TMPDIR}/gophernicus-${RELEASE}"
 
 # Remove build leftovers etc
