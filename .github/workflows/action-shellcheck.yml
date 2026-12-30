@@ -1,0 +1,25 @@
+name: Shellcheck
+permissions: {}
+
+
+on:
+  push:
+    # test this branch and staged PRs based on this branch code
+    branches: [ "master", "auto" ]
+
+  pull_request:
+    # test PRs targeting this branch code
+    branches: [ "master" ]
+
+jobs:
+  shellcheck:
+    name: Shellcheck
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Run ShellCheck
+      uses: ludeeus/action-shellcheck@master
+      with:
+        ignore_paths: ./configure ./build-aux/install-sh
+      env:
+        SHELLCHECK_OPTS:
