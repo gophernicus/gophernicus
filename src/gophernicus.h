@@ -179,7 +179,9 @@ size_t strlcat(char *dst, const char *src, size_t siz);
 #define TYPE_TEXT    '0'
 #define TYPE_MENU    '1'
 #define TYPE_ERROR    '3'
+#define TYPE_BINHEX4    '4'	
 #define TYPE_GZIP    '5'
+#define TYPE_UUENCODED  '6'
 #define TYPE_QUERY    '7'
 #define TYPE_BINARY    '9'
 #define TYPE_GIF    'g'
@@ -188,6 +190,10 @@ size_t strlcat(char *dst, const char *src, size_t siz);
 #define TYPE_IMAGE    'I'
 #define TYPE_MIME    'M'
 #define TYPE_DOC    'd'
+#define TYPE_PDF    'P'
+#define TYPE_SOUND  's'
+#define TYPE_GOPHERPLUS_MOVIE  ';'
+#define TYPE_GOPHERPLUS_IMAGE  ':'
 #define TYPE_TITLE    '!'
 
 /* Protocols */
